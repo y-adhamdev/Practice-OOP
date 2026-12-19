@@ -1,0 +1,4 @@
+interface IShippingMethod
+{
+    decimal CalculateCost();
+}
